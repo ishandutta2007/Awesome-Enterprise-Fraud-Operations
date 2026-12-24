@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Fraud-Operations/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Fraud-Operations?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Fraud-Operations/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Fraud-Operations?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Fraud-Operations/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Fraud-Operations?style=flat-square&color=blue" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -58,7 +58,7 @@ The global **Fraud Detection and Prevention (FDP)** market is valued at approxim
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting high-risk transaction webhooks to IP/email enrichment APIs, Slack escalation alerts, and account freeze actions.
@@ -154,7 +154,7 @@ Contributions are welcome! Please open a Pull Request to add or update entries. 
 
 ## ⚠️ Disclaimer
 
-This list is provided for informational and educational purposes only. Pricing, valuations, and star counts reflect publicly available data at the time of update and may change.
+This list is provided for informational and educational purposes only. Pricing, valuations, and Stars_Counts reflect publicly available data at the time of update and may change.
 
 ---
 
