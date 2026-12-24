@@ -160,4 +160,15 @@ This list is provided for informational and educational purposes only. Pricing, 
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Fraud-Operations&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Enterprise-Fraud-Operations&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Fraud-Operations&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Fraud-Operations&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Fraud Operations**! If you found this directory helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your Fraud Ops, Risk, and FinTech network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
