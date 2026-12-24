@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Radar for Fraud Teams](https://stripe.com)**  
-
-  Machine-learning payment fraud prevention suite trained across billions of global Stripe transactions, offering custom rule builders, 3DS dynamic authentication, blocklists, and manual review queues.
-
-
-
-- **[Sift](https://sift.com)**  
-
-  Digital Trust & Safety platform uniting real-time payment fraud protection, account takeover (ATO) defense, content abuse detection, and automated dispute management.
-
-
-
-- **[Forter](https://forter.com)**  
-
-  AI-driven identity and e-commerce fraud prevention platform delivering real-time automated approve/decline decisions across checkout, account login, and returns abuse.
-
-
-
-- **[Riskified](https://riskified.com)**  
-
-  E-commerce fraud and chargeback protection platform offering guaranteed order approvals, policy abuse prevention, and automated dispute resolution.
-
-
-
-- **[LexisNexis ThreatMetrix](https://lexisnexis.com)**  
-
-  Global digital identity intelligence and device-profiling network analyzing behavioral biometrics, device fingerprints, and cross-merchant threat signals in real time.
-
-
-
-- **[Feedzai](https://feedzai.com)**  
-
-  Enterprise AI-native RiskOps platform protecting global banks and payment processors against card fraud, authorized push payment (APP) scams, and money laundering.
-
-
-
-- **[NICE Actimize](https://niceactimize.com)**  
-
-  Enterprise financial crime, Anti-Money Laundering (AML), and autonomous fraud management suite trusted by tier-1 banks for transaction monitoring and regulatory reporting.
-
-
-
-- **[FICO Falcon Fraud Manager](https://fico.com)**  
-
-  Industry-benchmark payment card and banking fraud detection engine powered by consortium neural networks, adaptive analytics, and real-time transaction scoring.
-
-
-
-- **[Sardine](https://sardine.ai)**  
-
-  Modern fraud, compliance, and behavior-biometrics platform combining device intelligence, instant ACH/card/crypto risk scoring, and unified KYC/AML case management.
-
-
-
-- **[Unit21](https://unit21.com)**  
-
-  No-code Risk & Compliance infrastructure platform enabling fintech and fraud operations teams to configure real-time transaction monitoring rules, investigate alerts, and file SARs.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Stripe Radar for Fraud Teams](https://stripe.com)** | Machine-learning payment fraud prevention suite trained across billions of global Stripe transactions, offering custom rule builders, 3DS dynamic authentication, blocklists, and manual review queues. | **$10/month** (Radar Standard; Radar Plus from **$14/month**, Radar Pro from **$20/month**, or ~$0.05/screened transaction) | **Free forever (Radar Lite):** Included with standard Stripe processing; covers baseline ML fraud screening, card-testing prevention, and early fraud warnings (excludes custom rules, risk scores, and manual review queues). |
+| **[Sift](https://sift.com)** | Digital Trust & Safety platform uniting real-time payment fraud protection, account takeover (ATO) defense, content abuse detection, and automated dispute management. | **~$50,000+/year** (estimated enterprise contract minimum based on API/event volume; quote-based) | **No self-serve free trial:** Evaluation requires a custom product demo and sales consultation. |
+| **[Forter](https://forter.com)** | AI-driven identity and e-commerce fraud prevention platform delivering real-time automated approve/decline decisions across checkout, account login, and returns abuse. | **Quote-based** (priced by annual GMV, transaction volume, and selected modules) | **No self-serve free trial:** Evaluation is conducted via custom demos and parallel proof-of-concept (PoC) testing with sales. |
+| **[Riskified](https://riskified.com)** | E-commerce fraud and chargeback protection platform offering guaranteed order approvals, policy abuse prevention, and automated dispute resolution. | **Performance-based % fee per transaction** (quote-based by annual e-commerce revenue; Shopify app free to install) | **No self-serve free trial:** Evaluation requires a sales consultation and custom demo. |
+| **[LexisNexis ThreatMetrix](https://lexisnexis.com)** | Global digital identity intelligence and device-profiling network analyzing behavioral biometrics, device fingerprints, and cross-merchant threat signals in real time. | **From ~$500+/month** (fractional per-API-call pricing with annual minimum floors and implementation fees; quote-based) | **No self-serve free trial:** Evaluation requires a formal consultation, demo, or PoC through LexisNexis Risk Solutions. |
+| **[Feedzai](https://feedzai.com)** | Enterprise AI-native RiskOps platform protecting global banks and payment processors against card fraud, authorized push payment (APP) scams, and money laundering. | **Quote-based** (enterprise annual licensing scaled by transaction volume and selected modules) | **No self-serve free trial:** Evaluation is offered via product demonstrations and scoped onboarding pilots/PoCs. |
+| **[NICE Actimize](https://niceactimize.com)** | Enterprise financial crime, Anti-Money Laundering (AML), and autonomous fraud management suite trusted by tier-1 banks for transaction monitoring and regulatory reporting. | **~$50,000+/year** (estimated starting annual subscription for mid-sized institutions; quote-based) | **No self-serve free trial:** Evaluation requires a sales consultation and product demonstration. |
+| **[FICO Falcon Fraud Manager](https://fico.com)** | Industry-benchmark payment card and banking fraud detection engine powered by consortium neural networks, adaptive analytics, and real-time transaction scoring. | **From ~$250/month** (nominal directory base; enterprise contracts quote-based by FI size and transaction volume) | **No self-serve free trial:** Evaluation requires a formal product demo, consultation, or PoC with FICO. |
+| **[Sardine](https://sardine.ai)** | Modern fraud, compliance, and behavior-biometrics platform combining device intelligence, instant ACH/card/crypto risk scoring, and unified KYC/AML case management. | **~$95,000/year** (estimated average annual contract with monthly platform fee + usage-based API/MAU charges; quote-based) | **No self-serve free trial:** Sandbox access and product demos are available only through sales. |
+| **[Unit21](https://unit21.com)** | No-code Risk & Compliance infrastructure platform enabling fintech and fraud operations teams to configure real-time transaction monitoring rules, investigate alerts, and file SARs. | **~$33,000/year** (estimated starting annual contract based on transaction volume and modules; quote-based) | **No self-serve free trial:** Evaluation requires scheduling a custom demo and pilot program with sales. |
 
 
 
